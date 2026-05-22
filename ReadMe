@@ -39,15 +39,6 @@ print("Dataset path:", path)
 
 ## ⚙️ Installation
 
-### 1. Clone the repository
-
-```bash id="y0v0zj"
-git clone https://github.com/vaishnavi123-cOde/tb_detection.git
-cd tb_detection
-```
-
----
-
 ### 2. Install dependencies
 
 ```bash id="b2j9wq"
